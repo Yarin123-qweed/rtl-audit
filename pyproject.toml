@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "rtl-audit-local"
+version = "0.1.0"
+description = "Local RTL HTML linting and accessibility hints"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+[project.scripts]
+rtl-audit = "rtl_audit.__main__:main"
+[tool.setuptools.packages.find]
+include = ["rtl_audit*"]
